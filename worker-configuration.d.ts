@@ -8,7 +8,9 @@ declare namespace Cloudflare {
 	interface Env {
 	}
 }
-interface Env extends Cloudflare.Env {}
+interface Env extends Cloudflare.Env {
+  IMAGES_BUCKET: any;
+}
 
 // Begin runtime types
 /*! *****************************************************************************
